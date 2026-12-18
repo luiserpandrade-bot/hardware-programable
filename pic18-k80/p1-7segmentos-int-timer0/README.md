@@ -1,6 +1,6 @@
 # Práctica N.º 1 — Secuencias en 7 segmentos, interrupciones y Timer0
 
-**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero, UPS) · Apéndice de prácticas implementadas con PIC18F46K80 (SED I).
+**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero) · Apéndice de prácticas implementadas con PIC18F46K80.
 **Autor de la práctica:** Cristiam Romero (validada en laboratorio).
 
 Tres secuencias en un display de 7 segmentos seleccionadas por microswitch; velocidad ajustable con INT0/INT1 y base de tiempo de 10 ms con Timer0.
@@ -12,7 +12,7 @@ Tres secuencias en un display de 7 segmentos seleccionadas por microswitch; velo
 - `codigo/P1_PIC.X/` — proyecto MPLAB X (`#define PARTE 1` o `2`).
 - `hex/P1_parte1.hex` — versión con retardos bloqueantes.
 - `hex/P1_parte2.hex` — versión con Timer0 e interrupciones.
-- `guia.pdf` — guía de laboratorio en formato UPS.
+- `guia.pdf` — guía de laboratorio.
 - `informe.pdf` — informe completo de la práctica (con fotos y explicación del código).
 
 ## Plataforma

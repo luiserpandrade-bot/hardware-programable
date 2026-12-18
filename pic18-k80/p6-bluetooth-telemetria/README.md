@@ -1,6 +1,6 @@
 # Práctica N.º 6 — Control remoto y telemetría de un motor DC por Bluetooth HC-06
 
-**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero, UPS) · Apéndice de prácticas implementadas con PIC18F46K80 (SED I).
+**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero) · Apéndice de prácticas implementadas con PIC18F46K80.
 **Autor de la práctica:** Cristiam Romero (validada en laboratorio).
 
 Control de velocidad y giro del motor por PWM desde el celular vía Bluetooth HC-06, con telemetría de RPM (A3144) y temperatura (LM35) en LCD 1602.
@@ -11,7 +11,7 @@ Control de velocidad y giro del motor por PWM desde el celular vía Bluetooth HC
 ## Contenido de esta carpeta
 - `codigo/P6_BLE.X/` — proyecto MPLAB X.
 - `hex/P6_BLE.hex`.
-- `guia.pdf` — guía de laboratorio en formato UPS.
+- `guia.pdf` — guía de laboratorio.
 - `informe.pdf` — informe completo de la práctica (con fotos y explicación del código).
 
 ## Plataforma

@@ -1,6 +1,6 @@
 # Práctica N.º 0 — Entorno de desarrollo y programador LVP con Arduino Nano y Python
 
-**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero, UPS) · Apéndice de prácticas implementadas con PIC18F46K80 (SED I).
+**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero) · Apéndice de prácticas implementadas con PIC18F46K80.
 **Autor de la práctica:** Cristiam Romero (validada en laboratorio).
 
 Configurar MPLAB X + XC8, compilar un parpadeo de LED en RB3 y grabar el PIC18F46K80 por programación en bajo voltaje (LVP) usando un Arduino Nano como programador y un script de Python en la PC.
@@ -13,7 +13,7 @@ Configurar MPLAB X + XC8, compilar un parpadeo de LED en RB3 y grabar el PIC18F4
 - `codigo/programador_pic18f46k80/` — firmware del Arduino Nano que actúa como programador ICSP/LVP.
 - `codigo/programar_pic18k80.py` — script de Python (requiere `pyserial`) que envía el `.hex` al Arduino Nano.
 - `hex/P0_Blink.hex` — archivo listo para grabar.
-- `guia.pdf` — guía de laboratorio en formato UPS.
+- `guia.pdf` — guía de laboratorio.
 - `informe.pdf` — informe completo de la práctica (con fotos y explicación del código).
 
 ## Grabación

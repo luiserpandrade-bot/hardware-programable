@@ -1,6 +1,6 @@
 # Práctica N.º 3 — ALU de 4 bits con DIP switch y LCD 1602
 
-**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero, UPS) · Apéndice de prácticas implementadas con PIC18F46K80 (SED I).
+**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero) · Apéndice de prácticas implementadas con PIC18F46K80.
 **Autor de la práctica:** Cristiam Romero (validada en laboratorio).
 
 ALU de 4 bits con 8 operaciones seleccionadas por DIP switch; resultado y banderas C, Z, N, V en una LCD 1602 en modo de 4 bits.
@@ -11,7 +11,7 @@ ALU de 4 bits con 8 operaciones seleccionadas por DIP switch; resultado y bander
 ## Contenido de esta carpeta
 - `codigo/P3_ALU.X/` — proyecto MPLAB X (`Pines.h`, `Lcd.h`, `Lcd.c`, `main.c`).
 - `hex/P3_ALU.hex`.
-- `guia.pdf` — guía de laboratorio en formato UPS.
+- `guia.pdf` — guía de laboratorio.
 - `informe.pdf` — informe completo de la práctica (con fotos y explicación del código).
 
 ## Plataforma

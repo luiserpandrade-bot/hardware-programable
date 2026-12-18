@@ -1,6 +1,6 @@
 # Práctica N.º 4 — Motor DC con PWM, sensor Hall, teclado 4×4 y LCD 1602
 
-**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero, UPS) · Apéndice de prácticas implementadas con PIC18F46K80 (SED I).
+**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero) · Apéndice de prácticas implementadas con PIC18F46K80.
 **Autor de la práctica:** Cristiam Romero (validada en laboratorio).
 
 Velocidad y giro de un motor DC con puente H L298N y PWM (CCP2), medición de RPM con sensor Hall A3144 y Timer1, ciclos marcha-paro desde teclado 4×4.
@@ -11,7 +11,7 @@ Velocidad y giro de un motor DC con puente H L298N y PWM (CCP2), medición de RP
 ## Contenido de esta carpeta
 - `codigo/P4_Motor.X/` — proyecto MPLAB X (LCD, teclado y `main.c`).
 - `hex/P4_Motor.hex`.
-- `guia.pdf` — guía de laboratorio en formato UPS.
+- `guia.pdf` — guía de laboratorio.
 - `informe.pdf` — informe completo de la práctica (con fotos y explicación del código).
 
 ## Plataforma

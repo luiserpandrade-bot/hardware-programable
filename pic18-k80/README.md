@@ -1,6 +1,6 @@
-# Prácticas con PIC18F46K80 (SED I) — implementadas en laboratorio
+# Prácticas con PIC18F46K80 — implementadas en laboratorio
 
-**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero, UPS).
+**Libro:** *Arquitectura de hardware programable – Programación de sistemas embebidos* (Serpa, Chasi, Bueno y Romero).
 Prácticas desarrolladas y validadas por Cristiam Romero. Complementan las prácticas de la carpeta `pic18/` (PIC18F45K22 con MCC).
 
 | Práctica | Carpeta |

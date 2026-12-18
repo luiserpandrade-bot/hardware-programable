@@ -1,11 +1,11 @@
 # Arquitectura de hardware programable — código y videos de las prácticas
 
-Repositorio que acompaña al libro *Arquitectura de hardware programable: programación de sistemas embebidos* (Luis Serpa, Paul Chasi, Leonardo Bueno y Cristiam Romero, Universidad Politécnica Salesiana). Cada código QR del libro apunta a una carpeta de este repositorio.
+Repositorio que acompaña al libro *Arquitectura de hardware programable: programación de sistemas embebidos* (Luis Serpa, Paul Chasi, Leonardo Bueno y Cristiam Romero). Cada código QR del libro apunta a una carpeta de este repositorio.
 
 | Plataforma | Carpeta | Prácticas |
 |---|---|---|
-| PIC18F46K80 (SED I, implementadas en laboratorio) | `pic18-k80/` | p0–p7 |
-| FPGA Nexys A7 (SED II) | `fpga/` | p1–p7 |
+| PIC18F46K80 (implementadas en laboratorio) | `pic18-k80/` | p0–p7 |
+| FPGA Nexys A7 | `fpga/` | p1–p7 |
 | STM32F407G-DISC1 | `stm32/` | p0–p4 |
 | chipKIT Max32 (PIC32) | `pic32/` | p1–p2 |
 | ESP32 | `esp32/` | p1 matriz WS2812, p2 MicroPython GPIO/ADC, p3 Firebase, p4 Adafruit IO, p5 Node-RED/MQTT |

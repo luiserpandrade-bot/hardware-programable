@@ -299,7 +299,7 @@ void loop(){
       break;
     case 4:
       // scrollMessage hace un ciclo completo (entra/sale). Ejecutamos continuamente.
-      scrollMessage("UPS CUENCA", 60, CHSV(0, 0, 255));
+      scrollMessage("HOLA MUNDO", 60, CHSV(0, 0, 255));
       break;
     default:
       mode = 0;
